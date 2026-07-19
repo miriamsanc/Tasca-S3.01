@@ -14,7 +14,7 @@ $event2 = new Event("Swimming", "2024-08-02");
 $result1 = new Result($athlete1, $event1, "gold");
 $result2 = new Result($athlete2, $event2, "gold");
 
-$olympics1 = new Olympics([]);
+$olympics1 = new Olympics();
 $olympics1->addResult($result1);
 $olympics1->addResult($result2);
 
